@@ -953,12 +953,12 @@ function FrameworkCanvas() {
     { id: "1", style: { left: "18%", top: "72%" } },
     { id: "A", style: { left: "18%", top: "47%" }, process: "vertical" },
     { id: "2", style: { left: "18%", top: "22%" } },
-    { id: "B", style: { left: "37%", top: "22%" }, process: "horizontal" },
-    { id: "3", style: { left: "50%", top: "22%" } },
-    { id: "C", style: { left: "64%", top: "22%" }, process: "horizontal" },
-    { id: "4", style: { left: "82%", top: "22%" } },
-    { id: "D", style: { left: "82%", top: "47%" }, process: "vertical" },
-    { id: "5", style: { left: "82%", top: "72%" } },
+    { id: "B", style: { left: "38%", top: "22%" }, process: "horizontal" },
+    { id: "3", style: { left: "54%", top: "22%" } },
+    { id: "C", style: { left: "70%", top: "22%" }, process: "horizontal" },
+    { id: "4", style: { left: "86%", top: "22%" } },
+    { id: "D", style: { left: "86%", top: "47%" }, process: "vertical" },
+    { id: "5", style: { left: "86%", top: "72%" } },
   ];
 
   return (
@@ -986,8 +986,8 @@ function FrameworkCanvas() {
           <div className="level-band top" />
           <div className="level-band bottom" />
           <svg className="canvas-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M 18 72 L 18 22 L 82 22 L 82 72" />
-            <path d="M 18 22 L 82 22" className="soft-line" />
+            <path d="M 18 72 L 18 22 L 86 22 L 86 72" />
+            <path d="M 18 22 L 86 22" className="soft-line" />
           </svg>
           {canvasItems.map((item) => (
             <CanvasNode

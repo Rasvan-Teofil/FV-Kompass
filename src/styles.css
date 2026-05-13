@@ -313,7 +313,7 @@ h3 {
 
 .level-band {
   position: absolute;
-  left: 7%;
+  left: 82px;
   right: 3%;
   border-left: 1px dashed #c3d0c8;
   border-right: 1px dashed #c3d0c8;
@@ -334,7 +334,7 @@ h3 {
 
 .level-label {
   position: absolute;
-  left: 8%;
+  left: 98px;
   z-index: 1;
   border-radius: 8px;
   border: 1px solid rgba(49, 88, 143, 0.16);
@@ -346,11 +346,11 @@ h3 {
 }
 
 .level-label.principle {
-  top: 58px;
+  top: 28px;
 }
 
 .level-label.phenomenon {
-  bottom: 58px;
+  bottom: 42px;
 }
 
 .axis {
@@ -364,7 +364,7 @@ h3 {
 }
 
 .y-axis {
-  left: 18px;
+  left: 34px;
   top: 54px;
   bottom: 72px;
   width: 30px;
@@ -386,14 +386,14 @@ h3 {
 .y-axis span {
   position: absolute;
   top: 160px;
-  left: -48px;
+  left: -56px;
   transform: rotate(-90deg);
 }
 
 .x-axis {
   right: 42px;
   bottom: 22px;
-  left: 7%;
+  left: 82px;
   height: 30px;
   border-bottom: 2px solid #71847a;
 }
