@@ -915,7 +915,7 @@ function StartPage() {
       <section className="intro-band">
         <div>
           <p className="eyebrow">Interaktives Forschungsverständnis-Canvas</p>
-          <h1>Zustände und Prozesse deines Promotionsvorhabens sichtbar machen</h1>
+          <h1>Fortschritt Forschungsvorhaben</h1>
           <p className="lead">
             Arbeite vom Realweltproblem über Prinzipien, Forschungsstand, kumulative Paper-Architektur und
             Transfer zurück zur realweltlichen Problemlösung.
